@@ -2,7 +2,7 @@
     {
         "table_number": 1,
         "capacity": 2,
-        "is_available": true,
+        "is_available": false,
         "active_order_id": null
     },
     {

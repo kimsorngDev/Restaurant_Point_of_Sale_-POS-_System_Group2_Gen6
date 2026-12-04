@@ -57,9 +57,9 @@ class AuthManager:
   print(' RESTAURANT POS SYSTEM - STAFF LOGIN SCREEN ')
   print('=' * 55)
   print(' Default test credentials:')
-  print(' • Admin: admin / admin123')
-  print(' • Cashier: cashier / cashier123')
-  print(' • Waiter: waiter / waiter123')
+  print(' • Admin: admin') # / admin123
+  print(' • Cashier: cashier') # / cashier123
+  print(' • Waiter: waiter') # / waiter123
   print('-' * 55)
   attempts = 0
   while attempts < max_attempts:
